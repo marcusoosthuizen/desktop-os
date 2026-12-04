@@ -6,6 +6,7 @@ modules:
       nonfree: negativo17
       files:
         - terra.repo
+        - vscode.repo
     install:
       packages:
         - noctalia
@@ -49,3 +50,15 @@ modules:
         - libwebp-tools # for converting stuff to webp
         - fantasquesansmono-nerd-fonts # epic font
         - aspell-en # spell check
+
+  # glfw dev
+  - type: dnf
+    install:
+      packages:
+        - libX11-devel
+        - libXcursor-devel
+        - libXrandr-devel
+        - libXinerama-devel
+        - mesa-libGL-devel
+        - libXi-devel
+        - libXxf86vm-devel
