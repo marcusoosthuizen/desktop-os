@@ -54,6 +54,7 @@ modules:
   - type: dnf
     install:
       packages:
+        - gcc
         - libX11-devel
         - libXcursor-devel
         - libXrandr-devel
