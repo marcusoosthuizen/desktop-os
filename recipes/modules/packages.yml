@@ -6,7 +6,6 @@ modules:
       nonfree: negativo17
       files:
         - terra.repo
-        - vscode.repo
     install:
       packages:
         - noctalia
