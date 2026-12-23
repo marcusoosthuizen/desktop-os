@@ -12,12 +12,10 @@ This is my custom atomic image based off [Universal Blue](https://github.com/ubl
 
 ## First Boot
 On first boot, [chezmoi](https://www.chezmoi.io/) initialises default configs from my [dotfiles](https://github.com/marcusoosthuizen/dotfiles) repo & installs the remaining applications as flatpaks:
-- [Boxes](https://apps.gnome.org/Boxes/)
 - [Bottles](https://usebottles.com/)
 - [EasyTag](https://gitlab.gnome.org/GNOME/easytag)
 - [Feishin](https://github.com/jeffvli/feishin/)
 - [Kdenlive](https://kdenlive.org/)
-- [Localsend](https://localsend.org/)
 - [Libreoffice](https://www.libreoffice.org/)
 - [OBS](https://obsproject.com/)
 - [Obsidian](https://obsidian.md/)
