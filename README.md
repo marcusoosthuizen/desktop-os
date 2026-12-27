@@ -4,7 +4,7 @@ This is my custom atomic image based off [Universal Blue](https://github.com/ubl
 
 ## Changes from Base Image
 - Fully configured setup using [noctalia](https://github.com/noctalia-dev/noctalia) & [niri](https://github.com/niri-wm/niri)
-- [foot](https://codeberg.org/dnkl/foot), [nautilus](https://apps.gnome.org/Nautilus/), [imv](https://sr.ht/~exec64/imv/), [mpv](https://github.com/mpv-player/mpv) & discord bundled in
+- [foot](https://codeberg.org/dnkl/foot), [imv](https://sr.ht/~exec64/imv/), [mpv](https://github.com/mpv-player/mpv), luciole & discord bundled in
 - Firefox replaced with [Zen Browser](https://zen-browser.app/)
 - For gaming, Steam is preinstalled with [Millennium](https://github.com/SteamClientHomebrew/Millennium)
 - [Mise](https://mise.jdx.dev/) for dev & cli tools and [Zed](https://zed.dev/) for code editing
