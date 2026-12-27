@@ -15,8 +15,7 @@ modules:
         - imv
         - foot
         - mpv
-        - nautilus
-        - file-roller-nautilus # file roller support
+        - luciole
         - gvfs-mtp # MTP support for GVFS
         - xdg-user-dirs # default folders
         - steam
